@@ -1,0 +1,6 @@
+if SHIELD_SANKEN
+
+config ZMK_KEYBOARD_NAME
+    default "sanken"
+
+endif
