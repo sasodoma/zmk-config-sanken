@@ -13,4 +13,24 @@
             >;
         };
     };
+
+    combos {
+        compatible = "zmk,combos";
+        combo_pair {
+            timeout-ms = <50>;
+            key-positions = <0 2>;
+            bindings = <&bind BT_CLR 0 0>;
+        };
+    };
+
+    behaviors {
+        bind: hold_to_bind {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <5000>;
+            bindings = <&bt>, <&none>;
+            display-name = "Hold-to-Bind";
+        };
+    };
 };
