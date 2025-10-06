@@ -8,9 +8,9 @@
         label = "default_kscan";
 
         input-gpios =
-            <&gpio0  9 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>,
-            <&gpio1 15 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>,
-            <&gpio0 31 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+            <&gpio0  9 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+            <&gpio1 15 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+            <&gpio0 31 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
     };
 
     ext-power {
